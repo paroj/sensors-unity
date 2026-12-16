@@ -8,55 +8,61 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-06-20 02:13+0200\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-17 11:51+0000\n"
+"Last-Translator: Andi Chandler <andibing@users.noreply.hosted.weblate.org>\n"
+"Language-Team: English (United Kingdom) <https://hosted.weblate.org/projects/"
+"paroj/sensors-unity/en_GB/>\n"
 "Language: en_GB\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: ../sensors-gui.py:110
 msgid "Thermal Sensors"
-msgstr ""
+msgstr "Thermal Sensors"
 
 #: ../sensors-gui.py:110
 msgid "Fans"
-msgstr ""
+msgstr "Fans"
 
 #: ../sensors-gui.py:110
 msgid "Voltages"
-msgstr ""
+msgstr "Voltages"
 
 #: ../sensors-gui.py:117
 msgid "Sensor"
-msgstr ""
+msgstr "Sensor"
 
 #: ../sensors-gui.py:124
 msgid "Value"
-msgstr ""
+msgstr "Value"
 
 #: ../sensors-gui.py:131
 msgid "monitor"
-msgstr ""
+msgstr "monitor"
 
 #: ../window.ui.h:1
 msgid "_About"
-msgstr ""
+msgstr "_About"
 
 #: ../window.ui.h:2
 msgid "_Quit"
-msgstr ""
+msgstr "_Quit"
 
 #: ../window.ui.h:3
 msgid "Sensor Monitor"
-msgstr ""
+msgstr "Sensor Monitor"
 
 #: ../window.ui.h:4
 msgid "A GUI for lm-sensors"
-msgstr ""
+msgstr "A GUI for lm-sensors"
 
 #: ../window.ui.h:5
 msgid "translator-credits"
 msgstr ""
+"Launchpad Contributions:\n"
+"  Biffaboy https://launchpad.net/~curtisbull\n"
+"  gogo https://launchpad.net/~trebelnik-stefina\n"
+"  Andi Chandler https://translations.launchpad.net/~bing"
